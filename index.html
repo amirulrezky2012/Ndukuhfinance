@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ndukuh Finance</title>
+
+  <head>
+    <style>
+
+      body {
+        background-image: url('assets/image/ndukuhfinance.png');
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        overflow: hidden;
+        background-repeat: no-repeat;
+        margin: 0;
+      }
+
+      @font-face {
+        font-family: 'Fruktur';
+        src: url('assets/font/Fruktur-Italic.ttf');
+      }
+
+      @font-face {
+        font-family: 'IBMPlexBold';
+        src: url('assets/font/IBMPlexSerif-Bold.ttf');
+      }
+
+      @font-face {
+        font-family: 'IBMPlexBoldItalic';
+        src: url('assets/font/IBMPlexSerif-BoldItalic.ttf');
+      }
+
+      @keyframes slideUp {
+          from {
+            opacity: 0;
+            transform: translateY(40px);
+          }
+
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+
+      @keyframes slideIn {
+        from {
+          opacity: 0;
+          transform: translateX(-40px);
+        }
+
+        to {
+          opacity: 1;
+          transform:
+          translateX(0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+
+        to {
+          opacity: 1;
+        }
+      }
+      
+      .judul {
+  background: linear-gradient(to right top, #0fbc00, #84ff7a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-size: 40px;
+  font-weight: bold;
+  font-family: 'Fruktur', serif;
+  margin-left:-2vh;
+  text-align: center;
+  margin-top: 8vh;
+  margin-bottom: -1.5vh;
+  animation: slideUp 0.3s ease-in;
+}
+
+      .slogan {
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        text-align: center;
+        font-family: 'IBMPlexBoldItalic', serif;
+        margin-left: -3vh;
+        margin-bottom: 1vh;
+        text-shadow:
+        2px 0px 5px #14ff00;
+        animation: slideUp 0.3s ease forwards;
+        animation-delay: 0.2s;
+        opacity: 0;
+      }
+
+      .desc {
+        color: white;
+        font-size: 14px;
+        font-weight: 500;
+        font-family: 'IBMPlexBold', serif;
+        text-align: center;
+        padding-left: -5vh;
+        margin-bottom: 1vh;
+        animation: slideUp 0.3s ease forwards;
+        animation-delay: 0.4s;
+        opacity: 0;
+      }
+
+      .picture {
+        width: 320px;
+        height: 80px;
+        display: block;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+        margin-bottom: 8vh;
+        animation: slideUp 0.3s ease forwards;
+        animation-delay: 0.6s;
+        opacity: 0;
+      }
+
+      .btn {
+        background-color: #12e100;
+        border: 2px solid lab(0% 0 0);
+        border-radius: 5px;
+        display: block;
+        text-decoration: none;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0px 0px 5px#14ff00;
+        color: #ffffff;
+        width: 140px;
+        height: 40px;
+        font-weight: bold;
+        font-size: 20px;
+        margin: 0 auto;
+        animation: slideIn 0.5s ease forwards;
+        animation-delay: 1.2s;
+        opacity: 0;
+        transition: 0.2s ease;
+      }
+
+      .btn:active {
+        box-shadow:
+        0 0 5px #14ff00,
+        0 0 15px #0fbc00,
+        0 0 30px #19a405;
+
+        transform: scale(0.96);
+      }
+
+      @keyframes letterUp {
+        from {
+          opacity: 0;
+          transform: 
+          translateY(40px);
+        }
+
+        to {
+          opacity: 1;
+          transform:
+          translateY(0);
+        }
+      }
+      
+    </style>
+  </head>
+
+  <body>
+
+    <h1 class="judul">Ndukuh Finance</h1>
+    <p class="slogan">Think Smart, Grow Wealth</p>
+    <p class="desc">Ndukuh Finance is a modern platform dedicated to financial education, trading, investment, technology, and business development.</p>
+
+    <img src="assets/image/3background.png" class="picture">
+
+    <a href="beranda/index.html" style="text-decoration: none;"><button class="btn">Jelajahi</button></a>
+  </body>
+</html>
